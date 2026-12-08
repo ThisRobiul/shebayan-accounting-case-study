@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Accountant
+    participant A as Journal posting service
+    participant S as General ledger store
+    U->>A: POST /v1/journals
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return POSTED
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

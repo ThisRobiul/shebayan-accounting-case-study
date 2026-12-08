@@ -1,0 +1,32 @@
+erDiagram
+    JOURNAL ||--o{ JOURNAL_LINE : relates_to
+    JOURNAL ||--o{ ACCOUNTING_PERIOD : relates_to
+    JOURNAL ||--o{ REVERSAL_LINK : relates_to
+    JOURNAL {
+        uuid id PK
+        string ledger_id
+        string period_key
+        string posting_date
+        string status
+    }
+    JOURNAL_LINE {
+        uuid id PK
+        string journal_id
+        string account_id
+        int debit_paisa
+        int credit_paisa
+    }
+    ACCOUNTING_PERIOD {
+        uuid id PK
+        string journal_id
+        string period_key
+        int policy_version
+        string closed_at
+    }
+    REVERSAL_LINK {
+        uuid id PK
+        string journal_id
+        string reversal_journal_id
+        string reason
+        string created_at
+    }

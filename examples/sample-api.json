@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/journals",
+  "request": {
+    "debit_paisa": 100000,
+    "credit_paisa": 100000,
+    "period": "2026-12"
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "POSTED",
+    "version": 1
+  },
+  "example": "synthetic"
+}
