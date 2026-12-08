@@ -8,7 +8,7 @@ Accounting Software — Concept / Architecture Study.
 
 Post balanced, reversible journals. The study explains how to debits and credits remain balanced after reversible corrections and examines this trade-off: Derive postings from transaction evidence. Materialize read models for reports while keeping complete source-to-journal traceability.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-accounting-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-accounting-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Post balanced, reversible journals. The study explains how to debits and credits
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-accounting-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-accounting-case-study/)
